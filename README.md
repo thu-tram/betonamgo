@@ -118,6 +118,7 @@ A curated list of Vietnamese language learning resources.
 
 - [Youglish Vietnamese](https://youglish.com/vietnamese): Youglish but for Vietnamese.
 - [Forvo](https://forvo.com/languages/vi/): Search for a word and hear it pronounced by a native speaker.
+- [GetYouTubeTranscript](https://getyoutubetranscript.com/youtube-transcript-generator) - Paste a link to a Vietnamese YouTube video to get its captions as a transcript with timestamps, so you can read along with native speakers or translate the lines you don't catch.
 - [Học Tiếng Việt (VTV)](https://vtv.vn/hoc-tieng-viet.htm) - A state-sponsored educational resource providing high-quality video content and structured lessons for mastering native-level pronunciation and vocabulary.
 
 ### E-Reader Dictionaries
