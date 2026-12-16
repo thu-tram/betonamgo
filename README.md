@@ -449,6 +449,7 @@ Topics: Sleep, Easy Listening, For Children, Meditation
 
 ### Health, Fitness, Sports
 
+- [Health Vietnam](https://healthvietnam.com/) - Bilingual Vietnamese-English public health encyclopedia covering 2,235+ structured medical guides across 28 specialties and 41 free clinical calculators (`CC BY 4.0`).
 - [Tạp chí khoa học thể thao](https://vjol.info.vn/index.php/tckhthethao)
 - [iRace.vn](https://irace.vn/) - The premier online community for runners in Vietnam, offering resources for race registration, training programs, and virtual running events.
 - [VietRace365](https://www.vietrace365.vn/) - A leading platform dedicated to organizing professional virtual and offline races, including marathons and cycling events to promote an active lifestyle.
