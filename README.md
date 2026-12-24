@@ -163,6 +163,7 @@ A curated list of Vietnamese language learning resources.
 
 - [※ Vietnamese Anki Decks](https://daihocmo.github.io/learn-vietnamese/resources/#vocabulary) - Collection of Vietnamese Learning Anki Decks.
 - [Vietnamese - Flashcardo](https://flashcardo.com/vietnamese-flashcards/) - Vietnamese Flashcards by topics
+- [VNZig Vietnamese Word Defense](https://vnzig.com/vietnamese-gacha) - Free browser vocabulary game (100 words, 6 rounds) with toggleable Southern (Saigon) and Northern (Hanoi) audio. No account required.
 
 ### Grammar
 
@@ -174,6 +175,7 @@ A curated list of Vietnamese language learning resources.
 ### Listening
 
 - [Levion](https://podcasts.apple.com/us/podcast/levion-learn-vietnamese-online/id1518405891) - Formerly Your Vietnamese Tutor, a Vietnamese learning podcast.
+- [VNZig Vietnamese 6-Tone Audio Guide](https://vnzig.com/vietnamese/tones) - Interactive 6-tone Hanoi soundboard and 30-second blind ear quiz for practicing Vietnamese tones.
 
 ### Chu Nom
 
