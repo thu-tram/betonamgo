@@ -119,6 +119,7 @@ A curated list of Vietnamese language learning resources.
 - [Youglish Vietnamese](https://youglish.com/vietnamese): Youglish but for Vietnamese.
 - [Forvo](https://forvo.com/languages/vi/): Search for a word and hear it pronounced by a native speaker.
 - [Học Tiếng Việt (VTV)](https://vtv.vn/hoc-tieng-viet.htm) - A state-sponsored educational resource providing high-quality video content and structured lessons for mastering native-level pronunciation and vocabulary.
+- [Đúng Chưa? Vietnamese Tone Chart](https://dungchua.app/vietnamese-tones/tone-marks-and-diacritics) - Free interactive Vietnamese tone marks and diacritics audio chart comparing Hanoi 6-tone and Saigon 5-tone minimal pairs in the browser.
 
 ### E-Reader Dictionaries
 
