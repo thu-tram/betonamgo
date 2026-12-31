@@ -476,6 +476,7 @@ Topics: Sleep, Easy Listening, For Children, Meditation
 - [Việt Nam Quiz](https://vietnamquiz.com/) - A dedicated puzzle and quiz platform focusing on logic, vocabulary, spelling, and brain teasers in Vietnamese.
 - [EduQuiz](https://eduquiz.vn/) - A popular online testing and quiz platform used widely by Vietnamese students for academic practice and self-assessment across various subjects.
 - [Đề Thi Trắc Nghiệm](https://dethitracnghiem.vn/) - A comprehensive quiz repository offering thousands of online practice tests, ranging from K-12 academic subjects to IQ and EQ assessments.
+- [Nối từ (Vietnamese Word Chain)](https://muchgems.com/en/vietnamese-word-chain/) - A browser version of the classic word game: answer with a two-syllable word that starts with the last syllable of the previous one, tone marks included.
 
 ### Science
 
